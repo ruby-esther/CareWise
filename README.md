@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CareWise — AI-Powered Healthcare Assistant
 
 ## Architecture Overview
@@ -107,4 +107,4 @@ synthetic data generation and real DDXPlus integration instructions.
 =======
 # CareWise
 CareWise – a smart healthcare support system using AI.
->>>>>>> 7b6c6a1a51496ccaca1e91d864487c97872e5f4c
+
