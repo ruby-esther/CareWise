@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+*.pkl
+*.joblib
+
+# Node
+node_modules/
+dist/
+.env
+npm-debug.log*
+
+# ML models (large — use git-lfs or exclude)
+ai_service/ml/models/*.pkl
+ai_service/ml/models/*.json
+ai_service/ml/data/*.csv
+
+# Misc
+.DS_Store
+*.log
+.idea/
+.vscode/
