@@ -5,20 +5,20 @@
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│  Frontend (React + Vite)  :5173                          │
-│  Login UI │ Voice/Text UI │ SHAP Visualization           │
+│  Frontend (React + Vite)  :5173                                   │
+│  Login UI │ Voice/Text UI │ SHAP Visualization                    │
 └───────────────────┬─────────────────────────────────────┘
                     │ HTTPS + JWT
 ┌───────────────────▼─────────────────────────────────────┐
-│  Backend (Node.js + Express)  :3001                      │
-│  Auth │ Session │ Dialogue Manager │ LLM Proxy           │
+│  Backend (Node.js + Express)  :3001                                │
+│  Auth │ Session │ Dialogue Manager │ LLM Proxy                    │
 └──────────┬────────────────────────┬────────────────────--┘
            │ REST                   │ REST
 ┌──────────▼──────────┐   ┌────────▼────────────────────-─┐
-│  AI Service (FastAPI)│   │  Hugging Face Inference API   │
-│  :8000               │   │  (LLM - communication only)   │
-│  spaCy + DistilBERT  │   └──────────────────────────────-┘
-│  XGBoost + SHAP      │
+│  AI Service (FastAPI)   │   │   Ollama setup                      │
+│  :8000                  │   │  (LLM - communication only)         │
+│  spaCy + DistilBERT     │   └──────────────────────────────--┘
+│  XGBoost + SHAP         │
 └─────────────────────┘
 ```
 
@@ -104,7 +104,5 @@ ENCODER_PATH=./ml/models/label_encoder.pkl
 ## Dataset
 DDXPlus-style structured symptom dataset. See `ai_service/ml/train.py` for
 synthetic data generation and real DDXPlus integration instructions.
-=======
-# CareWise
-CareWise – a smart healthcare support system using AI.
+
 
